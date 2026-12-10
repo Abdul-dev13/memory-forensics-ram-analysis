@@ -57,3 +57,8 @@ RAM dumps are **not** included in this repository — they are gigabytes in size
 - `README.md` — this file
 
 The full 15-page project report (PDF) and presentation are part of the university submission, due 1 December 2026.
+
+## Links
+
+- LinkedIn post about this project: https://www.linkedin.com/feed/update/urn:li:activity:7536654874311196672/
+
