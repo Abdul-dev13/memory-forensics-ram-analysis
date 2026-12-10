@@ -60,5 +60,5 @@ The full 15-page project report (PDF) and presentation are part of the universit
 
 ## Links
 
-- LinkedIn post about this project: https://www.linkedin.com/feed/update/urn:li:activity:7536654874311196672/
+- LinkedIn post about this project: https://www.linkedin.com/feed/update/urn:li:share:7536656677303906304/
 
