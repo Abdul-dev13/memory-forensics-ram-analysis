@@ -58,7 +58,6 @@ RAM dumps are **not** included in this repository — they are gigabytes in size
 
 The full 15-page project report (PDF) and presentation are part of the university submission, due 1 December 2026.
 
-## Links
+## Read the full story
 
-- LinkedIn post about this project: https://www.linkedin.com/feed/update/urn:li:share:7536656677303906304/
-
+I wrote up this experiment in simple words on my website: [I Searched My Own Computer's RAM — Here Is What Was Still in It](https://safeshieldx.com/blog/memory-forensics)
